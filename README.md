@@ -15,4 +15,3 @@ __Microsoft Generative and Agentic AI Basics Specialization__
   | ⏳ | Building intelligent agent workflows | Not Started |
 
 I am doing this courses as I start working on the Azure GenAI project at my work.
-
